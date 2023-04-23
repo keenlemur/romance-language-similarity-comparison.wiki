@@ -20,3 +20,5 @@ The output will display:
 * Sentence comparisons from most to least similar
 * Mean score of the comparisons
 * Value most similar to the mean of the comparisons
+
+![](https://github.com/keenlemur/romance-language-similarity-comparison/blob/main/Images/romance-language-comparison-demo.png)
